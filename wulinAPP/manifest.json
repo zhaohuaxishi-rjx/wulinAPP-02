@@ -1,0 +1,19 @@
+{
+  "name": "武林秘籍",
+  "short_name": "武林",
+  "description": "武林秘籍 · 成绩修炼系统",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#f5f0e6",
+  "background_color": "#f5f0e6",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='80' fill='%23f5f0e6'/><text x='256' y='360' font-size='300' text-anchor='middle' fill='%23c23a2b' font-family='serif'>秘</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
